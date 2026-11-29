@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'three-inch-strike-plate-screws-deadbolt-nc',
+    title: 'Should Every Deadbolt Strike Plate Use 3-Inch Screws?',
+    excerpt: 'Long strike screws help only when they match the exact lock, reinforcer, frame material, anchor location, and screw path. Learn when the common 3-inch rule does—and does not—fit.',
+    publishedDate: 'November 29, 2026',
+    datePublished: '2026-11-29',
+    readingTime: '11 min read',
+    category: 'Deadbolt Strike Reinforcement',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith checking a deadbolt strike plate, reinforcement hardware, jamb condition, frame material, alignment, and safe screw path before selecting fasteners',
+    seoTitle: '3-Inch Strike Plate Screws? | Harnett County, NC',
+    seoDescription: 'Should every deadbolt strike use 3-inch screws? Check the exact reinforcer, frame material, anchor location, screw path, damage, and alignment first.',
+    about: ['3 inch strike plate screws', 'Long screws for door strike plate', 'Deadbolt strike reinforcement', 'Door frame security', 'Harnett County residential locksmith'],
+  },
+  {
     slug: 'shed-door-standard-deadbolt-fit-nc',
     title: 'Will a Standard House Deadbolt Fit a Shed Door?',
     excerpt: 'Some solid outbuilding doors accept residential deadbolts; thin metal, hollow, double, or sliding doors may not. Check preparation, reinforcement, frame, strike, weather, and inside exit first.',

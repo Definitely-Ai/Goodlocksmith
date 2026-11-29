@@ -110,6 +110,7 @@ import EmployeeBusinessHoursAccessGuidePost from './EmployeeBusinessHoursAccessG
 import FireDamagedDoorLockGuidePost from './FireDamagedDoorLockGuidePost';
 import GarageEntryDoorDeadboltGuidePost from './GarageEntryDoorDeadboltGuidePost';
 import ShedDeadboltFitGuidePost from './ShedDeadboltFitGuidePost';
+import StrikePlateScrewGuidePost from './StrikePlateScrewGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -174,6 +175,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'three-inch-strike-plate-screws-deadbolt-nc') {
+    return <StrikePlateScrewGuidePost post={post} />;
+  }
 
   if (post.slug === 'shed-door-standard-deadbolt-fit-nc') {
     return <ShedDeadboltFitGuidePost post={post} />;
