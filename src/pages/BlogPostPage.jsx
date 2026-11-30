@@ -111,6 +111,7 @@ import FireDamagedDoorLockGuidePost from './FireDamagedDoorLockGuidePost';
 import GarageEntryDoorDeadboltGuidePost from './GarageEntryDoorDeadboltGuidePost';
 import ShedDeadboltFitGuidePost from './ShedDeadboltFitGuidePost';
 import StrikePlateScrewGuidePost from './StrikePlateScrewGuidePost';
+import RekeyablePadlockGuidePost from './RekeyablePadlockGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -175,6 +176,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'can-a-padlock-be-rekeyed-nc') {
+    return <RekeyablePadlockGuidePost post={post} />;
+  }
 
   if (post.slug === 'three-inch-strike-plate-screws-deadbolt-nc') {
     return <StrikePlateScrewGuidePost post={post} />;

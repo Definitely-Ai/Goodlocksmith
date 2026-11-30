@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'can-a-padlock-be-rekeyed-nc',
+    title: 'Can a Padlock Be Rekeyed Instead of Replaced?',
+    excerpt: 'Some keyed padlocks have serviceable or replaceable cylinders; many sealed consumer locks do not. Identify the exact model, keyway, condition, and application first.',
+    publishedDate: 'November 30, 2026',
+    datePublished: '2026-11-30',
+    readingTime: '12 min read',
+    category: 'Rekeyable Padlocks',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a keyed padlock model, removable cylinder, keyway, shackle, hasp, and authorization before planning rekeying or replacement',
+    seoTitle: 'Can a Padlock Be Rekeyed? | Harnett County, NC',
+    seoDescription: 'Can a padlock be rekeyed? Some models have removable cylinders; many do not. Check the model, keyway, condition, authorization, and hasp before service.',
+    about: ['Can a padlock be rekeyed', 'Rekeyable padlock cylinder', 'Keyed alike padlocks', 'Commercial padlock key system', 'Harnett County locksmith'],
+  },
+  {
     slug: 'three-inch-strike-plate-screws-deadbolt-nc',
     title: 'Should Every Deadbolt Strike Plate Use 3-Inch Screws?',
     excerpt: 'Long strike screws help only when they match the exact lock, reinforcer, frame material, anchor location, and screw path. Learn when the common 3-inch rule does—and does not—fit.',
