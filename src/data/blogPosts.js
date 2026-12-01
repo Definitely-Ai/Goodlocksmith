@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'lost-mailbox-key-who-replaces-lock-nc',
+    title: 'Lost Mailbox Key: USPS, Property Manager, or Locksmith?',
+    excerpt: 'First determine who owns and maintains the mailbox. USPS-owned cluster boxes, privately owned community boxes, and personal locking mailboxes follow different key and lock processes.',
+    publishedDate: 'December 1, 2026',
+    datePublished: '2026-12-01',
+    readingTime: '12 min read',
+    category: 'Mailbox Keys and Locks',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith reviewing mailbox ownership, compartment-lock model, key status, property-manager authorization, and USPS responsibility before private lock service',
+    seoTitle: 'Lost Mailbox Key: Who Replaces It? | Harnett County',
+    seoDescription: 'Lost a mailbox key? Learn when to contact USPS, a property manager or HOA, or a locksmith—and why mailbox ownership and authorization come first.',
+    about: ['Lost mailbox key', 'Mailbox lock replacement', 'Cluster mailbox key', 'Private mailbox lock', 'Harnett County locksmith'],
+  },
+  {
     slug: 'can-a-padlock-be-rekeyed-nc',
     title: 'Can a Padlock Be Rekeyed Instead of Replaced?',
     excerpt: 'Some keyed padlocks have serviceable or replaceable cylinders; many sealed consumer locks do not. Identify the exact model, keyway, condition, and application first.',
