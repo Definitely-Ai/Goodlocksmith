@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'access-control-audit-trail-employee-door-nc',
+    title: 'Can a Business Tell Which Employee Unlocked a Door?',
+    excerpt: 'Mechanical keys do not create automatic door-use records. Electronic systems can log assigned credential requests, doors, times, and selected events—but the evidence has important limits.',
+    publishedDate: 'December 2, 2026',
+    datePublished: '2026-12-02',
+    readingTime: '13 min read',
+    category: 'Access Control Audit Trails',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith comparing a mechanical key-control record with electronic door credential events, door sensors, timestamps, and access-control audit reports',
+    seoTitle: 'Access Control Audit Trails | Harnett County, NC',
+    seoDescription: 'Can a business tell who unlocked a door? Learn what access-control audit trails record, what unique credentials enable, and what a log cannot prove.',
+    about: ['Access control audit trail', 'Door access event log', 'Employee credential tracking', 'Electronic lock audit report', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'lost-mailbox-key-who-replaces-lock-nc',
     title: 'Lost Mailbox Key: USPS, Property Manager, or Locksmith?',
     excerpt: 'First determine who owns and maintains the mailbox. USPS-owned cluster boxes, privately owned community boxes, and personal locking mailboxes follow different key and lock processes.',
