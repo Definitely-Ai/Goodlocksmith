@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'can-locksmith-make-filing-cabinet-key-nc',
+    title: 'Can a Locksmith Make a Key for a Filing Cabinet?',
+    excerpt: 'Often—but the solution depends on the cabinet brand, lock design, authorization, key status, drawer linkage, and whether a replacement key, core, or complete lock is appropriate.',
+    publishedDate: 'December 3, 2026',
+    datePublished: '2026-12-03',
+    readingTime: '12 min read',
+    category: 'Filing Cabinet Keys and Locks',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a filing cabinet manufacturer, lock core, working key, drawer linkage, and authorization before planning key or lock service',
+    seoTitle: 'Filing Cabinet Key & Lock Help | Harnett County, NC',
+    seoDescription: 'Can a locksmith make a filing-cabinet key? Learn when duplication, a manufacturer key, removable core, full lock, or drawer repair may be appropriate.',
+    about: ['Filing cabinet key replacement', 'File cabinet lock replacement', 'Lost filing cabinet key', 'Office cabinet lock core', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'access-control-audit-trail-employee-door-nc',
     title: 'Can a Business Tell Which Employee Unlocked a Door?',
     excerpt: 'Mechanical keys do not create automatic door-use records. Electronic systems can log assigned credential requests, doors, times, and selected events—but the evidence has important limits.',

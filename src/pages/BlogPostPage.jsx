@@ -114,6 +114,7 @@ import StrikePlateScrewGuidePost from './StrikePlateScrewGuidePost';
 import RekeyablePadlockGuidePost from './RekeyablePadlockGuidePost';
 import LostMailboxKeyGuidePost from './LostMailboxKeyGuidePost';
 import AccessControlAuditTrailGuidePost from './AccessControlAuditTrailGuidePost';
+import FilingCabinetKeyGuidePost from './FilingCabinetKeyGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -178,6 +179,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'can-locksmith-make-filing-cabinet-key-nc') {
+    return <FilingCabinetKeyGuidePost post={post} />;
+  }
 
   if (post.slug === 'access-control-audit-trail-employee-door-nc') {
     return <AccessControlAuditTrailGuidePost post={post} />;
