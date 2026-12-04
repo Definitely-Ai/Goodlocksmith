@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'storm-door-lock-same-key-front-door-nc',
+    title: 'Can a Storm Door Lock Use the Same Key as the Front Door?',
+    excerpt: 'Sometimes—but only when the storm-door cylinder, main-door lock, keyway, model, thickness, and keying system are compatible. Identify both locks before ordering parts.',
+    publishedDate: 'December 4, 2026',
+    datePublished: '2026-12-04',
+    readingTime: '12 min read',
+    category: 'Storm Door Lock Compatibility',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith comparing a storm-door cylinder, main entry lock, keyways, door identification, and authorized house key before planning matching key service',
+    seoTitle: 'Storm Door & Front Door Same Key? | Harnett County',
+    seoDescription: 'Can a storm-door lock use the front-door key? Learn when compatible cylinders can be rekeyed and why model, thickness, keyway, and lock condition matter.',
+    about: ['Storm door lock same key as front door', 'Storm door cylinder rekey', 'Storm door key replacement', 'Keyed alike exterior doors', 'Harnett County residential locksmith'],
+  },
+  {
     slug: 'can-locksmith-make-filing-cabinet-key-nc',
     title: 'Can a Locksmith Make a Key for a Filing Cabinet?',
     excerpt: 'Often—but the solution depends on the cabinet brand, lock design, authorization, key status, drawer linkage, and whether a replacement key, core, or complete lock is appropriate.',
