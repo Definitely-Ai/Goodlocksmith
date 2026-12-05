@@ -116,6 +116,7 @@ import LostMailboxKeyGuidePost from './LostMailboxKeyGuidePost';
 import AccessControlAuditTrailGuidePost from './AccessControlAuditTrailGuidePost';
 import FilingCabinetKeyGuidePost from './FilingCabinetKeyGuidePost';
 import StormDoorSameKeyGuidePost from './StormDoorSameKeyGuidePost';
+import OutswingDoorSecurityGuidePost from './OutswingDoorSecurityGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -180,6 +181,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'outward-swinging-door-exposed-hinges-security-nc') {
+    return <OutswingDoorSecurityGuidePost post={post} />;
+  }
 
   if (post.slug === 'storm-door-lock-same-key-front-door-nc') {
     return <StormDoorSameKeyGuidePost post={post} />;

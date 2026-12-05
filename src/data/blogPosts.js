@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'outward-swinging-door-exposed-hinges-security-nc',
+    title: 'Are Exposed Hinges on an Outward-Swinging Door a Security Problem?',
+    excerpt: 'Exposed hinges deserve review, but outward swing is not automatically insecure. Check non-removable pins, security studs, locks, guards, frames, fit, and inside release.',
+    publishedDate: 'December 5, 2026',
+    datePublished: '2026-12-05',
+    readingTime: '13 min read',
+    category: 'Outward-Swinging Door Security',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith evaluating an outward-swinging exterior door, exposed hinges, non-removable pins, security studs, lock, latch guard, frame, and safe inside release',
+    seoTitle: 'Outward-Swinging Door Security | Harnett County, NC',
+    seoDescription: 'Are exposed hinges on an outward-swinging door insecure? Learn how non-removable pins, security studs, locks, guards, frames, and safe egress work together.',
+    about: ['Outward swinging door security', 'Exposed exterior door hinges', 'Non-removable hinge pins', 'Security hinge studs', 'Harnett County locksmith'],
+  },
+  {
     slug: 'storm-door-lock-same-key-front-door-nc',
     title: 'Can a Storm Door Lock Use the Same Key as the Front Door?',
     excerpt: 'Sometimes—but only when the storm-door cylinder, main-door lock, keyway, model, thickness, and keying system are compatible. Identify both locks before ordering parts.',
