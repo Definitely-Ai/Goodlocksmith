@@ -1,3 +1,4 @@
+import { renderReviews } from './render-reviews.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { blogPosts } from '../src/data/blogPosts.js';
@@ -45,6 +46,7 @@ const staticHomepage = `
           <p><a href="/blog">View every security guide</a></p>
         </div>
       </section>
+      ${renderReviews()}
       <section id="contact">
         <div class="container">
           <h2>Speak Directly With A Good Locksmith</h2>
