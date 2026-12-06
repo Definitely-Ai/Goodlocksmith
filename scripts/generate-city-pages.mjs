@@ -1,3 +1,4 @@
+import { renderReviews } from './render-reviews.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { cities, phoneLink, phoneNumber, services } from '../src/data/cities.js';
@@ -140,6 +141,7 @@ const renderStaticCityContent = (city, standalone = false) => `
 
       ${renderHelpfulLinks(city, standalone)}
 
+      ${renderReviews()}
       <section class="city-cta-section">
         <div class="container">
           <div class="cta-content">
