@@ -116,6 +116,15 @@
     {"src":"^/Wake-County$","dest":"/city-pages/Wake-County.html"},
     {"src":"^/blog$","dest":"/blog-pages/index.html"},
     {"src":"^/blog/([^/]+)$","dest":"/blog-pages/$1.html"},
+    {"src":"^/services/automotive-locksmith/?$","dest":"/service-pages/automotive-locksmith.html"},
+    {"src":"^/services/car-key-replacement/?$","dest":"/service-pages/car-key-replacement.html"},
+    {"src":"^/services/vehicle-lockouts/?$","dest":"/service-pages/vehicle-lockouts.html"},
+    {"src":"^/services/motorcycle-locksmith/?$","dest":"/service-pages/motorcycle-locksmith.html"},
+    {"src":"^/services/residential-rekeying/?$","dest":"/service-pages/residential-rekeying.html"},
+    {"src":"^/services/commercial-locksmith/?$","dest":"/service-pages/commercial-locksmith.html"},
+    {"src":"^/services/smart-lock-installation/?$","dest":"/service-pages/smart-lock-installation.html"},
+    {"src":"^/services/master-key-systems/?$","dest":"/service-pages/master-key-systems.html"},
+    {"src":"^/services/new-homeowner-rekeying/?$","dest":"/service-pages/new-homeowner-rekeying.html"},
     {"src":"/(.*)","dest":"/index.html"}
   ]
 }
