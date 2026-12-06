@@ -1,4 +1,5 @@
 import { renderReviews } from './render-reviews.mjs';
+import { servicePages } from '../src/data/servicePages.js';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { cities, phoneLink, phoneNumber, services } from '../src/data/cities.js';
@@ -139,6 +140,7 @@ const renderStaticCityContent = (city, standalone = false) => `
         </div>
       </section>
 
+      <section class="city-helpful-links"><div class="container"><h2>Explore Our Locksmith Services</h2><ul>${servicePages.map(p=>`<li><a href="https://www.goodlocksmith.com/services/${p.slug}">${escapeHtml(p.title)}</a></li>`).join("")}</ul></div></section>
       ${renderHelpfulLinks(city, standalone)}
 
       ${renderReviews()}
