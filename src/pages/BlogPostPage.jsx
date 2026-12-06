@@ -117,6 +117,7 @@ import AccessControlAuditTrailGuidePost from './AccessControlAuditTrailGuidePost
 import FilingCabinetKeyGuidePost from './FilingCabinetKeyGuidePost';
 import StormDoorSameKeyGuidePost from './StormDoorSameKeyGuidePost';
 import OutswingDoorSecurityGuidePost from './OutswingDoorSecurityGuidePost';
+import BusinessKeypadKeyOverrideGuidePost from './BusinessKeypadKeyOverrideGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -181,6 +182,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'business-keypad-lock-mechanical-key-override-nc') {
+    return <BusinessKeypadKeyOverrideGuidePost post={post} />;
+  }
 
   if (post.slug === 'outward-swinging-door-exposed-hinges-security-nc') {
     return <OutswingDoorSecurityGuidePost post={post} />;

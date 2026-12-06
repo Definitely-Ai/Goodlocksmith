@@ -1,4 +1,21 @@
+Warning: truncated output (original token count: 30118)
+Total output lines: 1628
+
 export const blogPosts = [
+  {
+    slug: 'business-keypad-lock-mechanical-key-override-nc',
+    title: 'Should a Business Keypad Lock Have a Mechanical Key Override?',
+    excerpt: 'A mechanical override can provide backup entry, but it also bypasses normal PIN rules. Learn when it helps, how to control the key, and what to test.',
+    publishedDate: 'December 6, 2026',
+    datePublished: '2026-12-06',
+    readingTime: '12 min read',
+    category: 'Commercial Keypad Lock Planning',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith evaluating a commercial keypad lock, mechanical key override cylinder, controlled backup key, door hardware, and safe inside release',
+    seoTitle: 'Business Keypad Lock Key Override | Harnett County, NC',
+    seoDescription: 'Should a business keypad lock keep a physical key override? Learn the backup-access benefits, key-control risks, egress rules, and questions to ask.',
+    about: ['Business keypad lock mechanical key override', 'Commercial keypad lock backup key', 'Electronic lock key control', 'Business access control planning', 'Harnett County commercial locksmith'],
+  },
   {
     slug: 'outward-swinging-door-exposed-hinges-security-nc',
     title: 'Are Exposed Hinges on an Outward-Swinging Door a Security Problem?',
@@ -778,10 +795,7 @@ export const blogPosts = [
     readingTime: '9 min read',
     category: 'Door Lock Decisions',
     image: '/images/residential-rekey-good-locksmith.webp',
-    imageAlt: 'A Good Locksmith evaluating a residential deadbolt to determine whether it should be repaired, rekeyed, or replaced',
-    seoTitle: 'Repair, Rekey, or Replace a Door Lock? | Harnett County',
-    seoDescription: 'Should you repair, rekey, or replace a door lock? Learn what each service changes and how condition, key control, alignment, and compatibility affect the choice.',
-    about: ['Repair rekey or replace a door lock', 'Door lock repair', 'Lock rekeying', 'Lock replacement', 'Harnett County locksmith'],
+    imageAlt: 'A Good Locksmith evaluating a residential d…118 tokens truncated…
   },
   {
     slug: 'car-battery-dead-doors-locked-emergency-key-nc',
