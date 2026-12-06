@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 30118)
-Total output lines: 1628
-
 export const blogPosts = [
   {
     slug: 'business-keypad-lock-mechanical-key-override-nc',
@@ -795,7 +792,10 @@ export const blogPosts = [
     readingTime: '9 min read',
     category: 'Door Lock Decisions',
     image: '/images/residential-rekey-good-locksmith.webp',
-    imageAlt: 'A Good Locksmith evaluating a residential d…118 tokens truncated…
+    imageAlt: 'A Good Locksmith evaluating a residential deadbolt to determine whether it should be repaired, rekeyed, or replaced',
+    seoTitle: 'Repair, Rekey, or Replace a Door Lock? | Harnett County',
+    seoDescription: 'Should you repair, rekey, or replace a door lock? Learn what each service changes and how condition, key control, alignment, and compatibility affect the choice.',
+    about: ['Repair rekey or replace a door lock', 'Door lock repair', 'Lock rekeying', 'Lock replacement', 'Harnett County locksmith'],
   },
   {
     slug: 'car-battery-dead-doors-locked-emergency-key-nc',
