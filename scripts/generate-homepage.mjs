@@ -1,4 +1,5 @@
 import { renderReviews } from './render-reviews.mjs';
+import { servicePages } from '../src/data/servicePages.js';
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { blogPosts } from '../src/data/blogPosts.js';
@@ -32,6 +33,7 @@ const staticHomepage = `
           <div class="services-grid">${services.map((service) => `<article class="service-card"><h3>${escapeHtml(service.name)}</h3><ul>${service.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul></article>`).join('')}</div>
         </div>
       </section>
+      <section class="services"><div class="container"><h2>Explore Our Locksmith Services</h2><ul>${servicePages.map(p=>`<li><a href="/services/${p.slug}">${escapeHtml(p.title)}</a></li>`).join("")}</ul></div></section>
       <section class="service-areas" id="areas">
         <div class="container">
           <h2>Local Locksmith Service Areas</h2>
