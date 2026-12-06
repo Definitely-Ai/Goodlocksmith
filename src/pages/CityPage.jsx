@@ -12,6 +12,7 @@ import {
     getCitySchema,
     getCityTitle,
 } from '../data/citySeo';
+import Reviews from '../components/Reviews';
 import './CityPage.css';
 
 const CityPage = () => {
@@ -272,6 +273,8 @@ const CityPage = () => {
                     </div>
                 </section>
             )}
+
+            <Reviews />
 
             {/* CTA Section */}
             <section className="city-cta-section">
