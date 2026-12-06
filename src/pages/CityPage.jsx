@@ -1,3 +1,4 @@
+import { servicePages } from '../data/servicePages';
 import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion as Motion } from 'framer-motion';
@@ -274,6 +275,7 @@ const CityPage = () => {
                 </section>
             )}
 
+            <section className="city-helpful-links"><div className="container"><h2>Explore Our Locksmith Services</h2><ul>{servicePages.map(p => <li key={p.slug}><a href={'/services/' + p.slug}>{p.title}</a></li>)}</ul></div></section>
             <Reviews />
 
             {/* CTA Section */}
