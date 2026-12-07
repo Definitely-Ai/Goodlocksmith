@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'deadbolt-works-inside-not-with-key-nc',
+    title: 'Deadbolt Works From Inside but Not With the Key: What Does That Tell You?',
+    excerpt: 'If the thumbturn works but the exterior key does not, compare both sides with the door open. The key, cylinder, tailpiece, mounting, latch, or alignment may differ.',
+    publishedDate: 'December 7, 2026',
+    datePublished: '2026-12-07',
+    readingTime: '12 min read',
+    category: 'Deadbolt Troubleshooting',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith comparing an inside deadbolt thumbturn with the exterior key, cylinder, tailpiece, bolt, strike, and open-door operation',
+    seoTitle: 'Deadbolt Works Inside but Not With Key | Harnett County',
+    seoDescription: 'Deadbolt works from inside but not with the key? Compare open-door operation and learn what the key, cylinder, tailpiece, latch, or alignment may reveal.',
+    about: ['Deadbolt works from inside but not with key', 'Deadbolt key will not turn', 'Deadbolt cylinder troubleshooting', 'Deadbolt tailpiece repair', 'Harnett County locksmith'],
+  },
+  {
     slug: 'business-keypad-lock-mechanical-key-override-nc',
     title: 'Should a Business Keypad Lock Have a Mechanical Key Override?',
     excerpt: 'A mechanical override can provide backup entry, but it also bypasses normal PIN rules. Learn when it helps, how to control the key, and what to test.',

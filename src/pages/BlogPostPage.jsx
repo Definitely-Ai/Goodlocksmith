@@ -118,6 +118,7 @@ import FilingCabinetKeyGuidePost from './FilingCabinetKeyGuidePost';
 import StormDoorSameKeyGuidePost from './StormDoorSameKeyGuidePost';
 import OutswingDoorSecurityGuidePost from './OutswingDoorSecurityGuidePost';
 import BusinessKeypadKeyOverrideGuidePost from './BusinessKeypadKeyOverrideGuidePost';
+import DeadboltThumbturnWorksKeyDoesNotGuidePost from './DeadboltThumbturnWorksKeyDoesNotGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -182,6 +183,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'deadbolt-works-inside-not-with-key-nc') {
+    return <DeadboltThumbturnWorksKeyDoesNotGuidePost post={post} />;
+  }
 
   if (post.slug === 'business-keypad-lock-mechanical-key-override-nc') {
     return <BusinessKeypadKeyOverrideGuidePost post={post} />;
