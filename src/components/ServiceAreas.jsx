@@ -5,7 +5,7 @@ import './ServiceAreas.css';
 
 const ServiceAreas = () => {
     const mainCities = [
-        { name: 'Lillington', slug: 'Lillington', county: 'Harnett County', badge: '🏠 Home Base', description: 'Lillington-based service for rekeying, lockouts, smart locks, homes and businesses' },
+        { name: 'Lillington', slug: 'Lillington', county: 'Harnett County', badge: null, description: 'Lillington-based service for rekeying, lockouts, smart locks, homes and businesses' },
         { name: 'Fuquay-Varina', slug: 'Fuquay-Varina', county: 'Wake County', badge: 'Priority Area', description: 'Residential and commercial rekeying, lockouts, smart locks and mobile service' },
         { name: 'Buies Creek', slug: 'Buies-Creek', county: 'Harnett County', badge: 'Campbell University Area', description: 'Locksmith service near Campbell University for homes, rentals and businesses' },
         { name: 'Coats', slug: 'Coats', county: 'Harnett County', badge: null, description: 'Rekeying, lockouts, smart locks and mobile service for Coats' },
@@ -24,7 +24,7 @@ const ServiceAreas = () => {
         { name: 'Sanford', slug: 'Sanford', county: 'Lee County', badge: null, description: 'Professional mobile locksmith service for the Sanford area' },
     ];
     const countyAreas = [
-        { name: 'Harnett County', slug: 'Harnett-County', description: 'Mobile locksmith coverage from our Lillington home base' },
+        { name: 'Harnett County', slug: 'Harnett-County', description: 'Mobile locksmith coverage throughout Harnett County' },
         { name: 'Wake County', slug: 'Wake-County', description: 'Southern Wake County service with Fuquay-Varina as a priority' },
     ];
     const additionalAreas = ['Holly Springs', 'Cameron', 'Spring Lake', 'Pittsboro', 'Apex', 'Garner'];
@@ -37,6 +37,11 @@ const ServiceAreas = () => {
                     <div className="patriotic-divider"><span className="line"></span><FaMapMarkerAlt /><span className="line"></span></div>
                     <p>Based in Lillington and serving nearby Harnett County, southern Wake County and surrounding communities</p>
                 </div>
+                <figure style={{ margin: '0 auto 2rem', maxWidth: '760px', textAlign: 'center' }}>
+                    <img src="/regional-locksmith-service-area.webp" alt="A Good Locksmith LLC approximate regional service area in North Carolina, including Lillington, Angier, Fuquay-Varina, Dunn, Erwin, Coats, Buies Creek, Benson, Sanford, Broadway, Holly Springs and surrounding communities." loading="lazy" decoding="async" style={{ display: 'block', width: '100%', height: 'auto', borderRadius: '12px' }} />
+                    <figcaption style={{ margin: '0.75rem 0' }}>Approximate mobile locksmith service coverage. Select a community below to explore local services. Additional locations may be serviced upon request.</figcaption>
+                    <a href="tel:984-480-5397" className="btn btn-primary"><FaPhone /> Call Now for Locksmith Service</a>
+                </figure>
                 <motion.div className="cities-grid" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} viewport={{ once: true }}>
                     {mainCities.map((city) => <Link key={city.slug} to={`/${city.slug}`} className="city-card"><div className="city-header"><FaMapMarkerAlt className="city-icon" /><div><h3>{city.name}, NC</h3><span className="county">{city.county}</span></div>{city.badge && <span className="city-badge">{city.badge}</span>}</div><p>{city.description}</p><span className="view-more">View Services →</span></Link>)}
                 </motion.div>
