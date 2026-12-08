@@ -24,10 +24,10 @@ const ServiceAreas = () => {
         { name: 'Sanford', slug: 'Sanford', county: 'Lee County', badge: null, description: 'Professional mobile locksmith service for the Sanford area' },
     ];
     const countyAreas = [
-        { name: 'Harnett County', slug: 'Harnett-County', description: 'Mobile locksmith coverage throughout Harnett County' },
+        { name: 'Harnett County', slug: 'Harnett-County', description: 'Mobile locksmith coverage in our Harnett County service area' },
         { name: 'Wake County', slug: 'Wake-County', description: 'Southern Wake County service with Fuquay-Varina as a priority' },
     ];
-    const additionalAreas = ['Holly Springs', 'Cameron', 'Spring Lake', 'Pittsboro', 'Apex', 'Garner'];
+    const additionalAreas = ['Holly Springs', 'Spring Lake'];
 
     return (
         <section className="service-areas" id="areas">
@@ -46,7 +46,7 @@ const ServiceAreas = () => {
                     {mainCities.map((city) => <Link key={city.slug} to={`/${city.slug}`} className="city-card"><div className="city-header"><FaMapMarkerAlt className="city-icon" /><div><h3>{city.name}, NC</h3><span className="county">{city.county}</span></div>{city.badge && <span className="city-badge">{city.badge}</span>}</div><p>{city.description}</p><span className="view-more">View Services →</span></Link>)}
                 </motion.div>
                 <motion.div className="county-section" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} viewport={{ once: true }}>
-                    <h3 className="subsection-title"><FaRoute /> County-Wide Coverage</h3>
+                    <h3 className="subsection-title"><FaRoute /> Regional County Coverage</h3>
                     <div className="county-grid">{countyAreas.map((county) => <Link key={county.slug} to={`/${county.slug}`} className="county-card"><h4>{county.name}</h4><p>{county.description}</p><span className="view-more">View All Areas →</span></Link>)}</div>
                 </motion.div>
                 <motion.div className="additional-areas" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} viewport={{ once: true }}>
