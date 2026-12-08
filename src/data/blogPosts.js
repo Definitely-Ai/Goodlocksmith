@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'how-to-secure-exterior-french-doors-nc',
+    title: 'How Do You Secure Exterior French Doors? Check Both Door Leaves',
+    excerpt: 'A French-door pair is only as secure as its active lock, inactive-leaf bolts, astragal, strike, frame, and alignment. Learn what to inspect before changing hardware.',
+    publishedDate: 'December 8, 2026',
+    datePublished: '2026-12-08',
+    readingTime: '13 min read',
+    category: 'French Door Security',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith inspecting an exterior French-door pair with an active lock, inactive-leaf flush bolts, astragal, strike, frame, and safe inside release',
+    seoTitle: 'How to Secure Exterior French Doors | Harnett County',
+    seoDescription: 'How do you secure exterior French doors? Check the active lock, inactive-leaf flush bolts, astragal, strike, frame, alignment, and safe inside release.',
+    about: ['How to secure exterior French doors', 'French door deadbolt', 'Inactive door flush bolts', 'French door astragal security', 'Harnett County residential locksmith'],
+  },
+  {
     slug: 'deadbolt-works-inside-not-with-key-nc',
     title: 'Deadbolt Works From Inside but Not With the Key: What Does That Tell You?',
     excerpt: 'If the thumbturn works but the exterior key does not, compare both sides with the door open. The key, cylinder, tailpiece, mounting, latch, or alignment may differ.',
