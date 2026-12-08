@@ -15,4 +15,4 @@ export const featuredReviews = [
         "text": "Mike! Thank you for helping me out tonight! I really appreciated how kind and professional you were and how easy you made the whole process. The customer service was excellent, and I’d definitely recommend you to anyone who needs a locksmith!"
     }
 ];
-export const reviewSnapshot = Object.freeze({ rating: '5.0', count: 65, date: 'December 6, 2026' });
+export const reviewSnapshot = Object.freeze({ rating: '5.0', count: 68, date: 'December 7, 2026' });
