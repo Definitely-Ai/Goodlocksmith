@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'deadbolt-only-extends-partway-nc',
+    title: 'Deadbolt Only Extends Partway? Check the Bolt Pocket Before Forcing It',
+    excerpt: 'Compare bolt travel with the door open and closed. A shallow or misaligned pocket, binding strike, door movement, installation issue, or worn lock may stop full extension.',
+    publishedDate: 'December 9, 2026',
+    datePublished: '2026-12-09',
+    readingTime: '12 min read',
+    category: 'Deadbolt Bolt-Throw Troubleshooting',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith comparing full deadbolt travel with the door open and checking strike alignment, bolt-pocket depth, frame fit, and smooth closed-door operation',
+    seoTitle: 'Deadbolt Only Extends Partway? | Harnett County, NC',
+    seoDescription: 'Deadbolt only extends partway? Compare open- and closed-door travel and learn how lock installation, strike alignment, and bolt-pocket depth affect operation.',
+    about: ['Deadbolt only extends partway', 'Deadbolt bolt pocket depth', 'Deadbolt strike alignment', 'Deadbolt will not fully extend', 'Harnett County locksmith'],
+  },
+  {
     slug: 'how-to-secure-exterior-french-doors-nc',
     title: 'How Do You Secure Exterior French Doors? Check Both Door Leaves',
     excerpt: 'A French-door pair is only as secure as its active lock, inactive-leaf bolts, astragal, strike, frame, and alignment. Learn what to inspect before changing hardware.',

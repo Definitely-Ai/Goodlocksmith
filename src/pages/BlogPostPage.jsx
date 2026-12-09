@@ -120,6 +120,7 @@ import OutswingDoorSecurityGuidePost from './OutswingDoorSecurityGuidePost';
 import BusinessKeypadKeyOverrideGuidePost from './BusinessKeypadKeyOverrideGuidePost';
 import DeadboltThumbturnWorksKeyDoesNotGuidePost from './DeadboltThumbturnWorksKeyDoesNotGuidePost';
 import FrenchDoorSecurityGuidePost from './FrenchDoorSecurityGuidePost';
+import DeadboltPartwayExtensionGuidePost from './DeadboltPartwayExtensionGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -184,6 +185,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'deadbolt-only-extends-partway-nc') {
+    return <DeadboltPartwayExtensionGuidePost post={post} />;
+  }
 
   if (post.slug === 'how-to-secure-exterior-french-doors-nc') {
     return <FrenchDoorSecurityGuidePost post={post} />;
