@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'business-door-latch-guard-gap-nc',
+    title: 'Will a Latch Guard Fix the Gap Beside a Business Door?',
+    excerpt: 'A latch guard may shield a compatible latch area, but it cannot repair door sag, a wrong strike, loose hardware, excessive clearance, or incomplete latching.',
+    publishedDate: 'December 10, 2026',
+    datePublished: '2026-12-10',
+    readingTime: '13 min read',
+    category: 'Commercial Door Latch Protection',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith evaluating a commercial door gap, latch guard, lock, strike, frame alignment, door swing, closer, and safe inside release',
+    seoTitle: 'Business Door Latch Guard & Gap | Harnett County, NC',
+    seoDescription: 'Will a latch guard fix a business-door gap? Learn how door swing, lock type, strike alignment, frame condition, clearances, and safe egress affect the answer.',
+    about: ['Commercial door latch guard', 'Business door gap security', 'Latch protector selection', 'Commercial door strike alignment', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'deadbolt-only-extends-partway-nc',
     title: 'Deadbolt Only Extends Partway? Check the Bolt Pocket Before Forcing It',
     excerpt: 'Compare bolt travel with the door open and closed. A shallow or misaligned pocket, binding strike, door movement, installation issue, or worn lock may stop full extension.',

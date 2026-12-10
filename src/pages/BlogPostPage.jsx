@@ -121,6 +121,7 @@ import BusinessKeypadKeyOverrideGuidePost from './BusinessKeypadKeyOverrideGuide
 import DeadboltThumbturnWorksKeyDoesNotGuidePost from './DeadboltThumbturnWorksKeyDoesNotGuidePost';
 import FrenchDoorSecurityGuidePost from './FrenchDoorSecurityGuidePost';
 import DeadboltPartwayExtensionGuidePost from './DeadboltPartwayExtensionGuidePost';
+import BusinessDoorLatchGuardGuidePost from './BusinessDoorLatchGuardGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -185,6 +186,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'business-door-latch-guard-gap-nc') {
+    return <BusinessDoorLatchGuardGuidePost post={post} />;
+  }
 
   if (post.slug === 'deadbolt-only-extends-partway-nc') {
     return <DeadboltPartwayExtensionGuidePost post={post} />;
