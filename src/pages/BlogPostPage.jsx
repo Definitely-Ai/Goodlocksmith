@@ -122,6 +122,7 @@ import DeadboltThumbturnWorksKeyDoesNotGuidePost from './DeadboltThumbturnWorksK
 import FrenchDoorSecurityGuidePost from './FrenchDoorSecurityGuidePost';
 import DeadboltPartwayExtensionGuidePost from './DeadboltPartwayExtensionGuidePost';
 import BusinessDoorLatchGuardGuidePost from './BusinessDoorLatchGuardGuidePost';
+import PanicBarKeypadEntryGuidePost from './PanicBarKeypadEntryGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -186,6 +187,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'panic-bar-door-keypad-entry-nc') {
+    return <PanicBarKeypadEntryGuidePost post={post} />;
+  }
 
   if (post.slug === 'business-door-latch-guard-gap-nc') {
     return <BusinessDoorLatchGuardGuidePost post={post} />;

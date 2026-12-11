@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'panic-bar-door-keypad-entry-nc',
+    title: 'Can You Add Keypad Entry to a Panic-Bar Door?',
+    excerpt: 'Often—but the outside keypad trim must match the exact exit device, door, preparation, power plan, and required functions while preserving immediate inside egress.',
+    publishedDate: 'December 11, 2026',
+    datePublished: '2026-12-11',
+    readingTime: '13 min read',
+    category: 'Panic-Bar Keypad Entry',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a commercial panic-bar door, outside keypad trim, exit-device model, door preparation, power plan, and safe inside release',
+    seoTitle: 'Keypad Entry for Panic-Bar Doors | Harnett County, NC',
+    seoDescription: 'Can you add keypad entry to a panic-bar door? Learn how exit-device compatibility, outside trim, door preparation, power, and safe egress affect the answer.',
+    about: ['Keypad entry for panic bar door', 'Panic bar keypad trim', 'Exit device access control', 'Commercial door keypad retrofit', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'business-door-latch-guard-gap-nc',
     title: 'Will a Latch Guard Fix the Gap Beside a Business Door?',
     excerpt: 'A latch guard may shield a compatible latch area, but it cannot repair door sag, a wrong strike, loose hardware, excessive clearance, or incomplete latching.',
