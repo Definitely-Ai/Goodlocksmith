@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'key-only-works-pulled-out-slightly-nc',
+    title: 'Why Does My Key Only Work When I Pull It Out Slightly?',
+    excerpt: 'A key that turns only at a partial-insertion “sweet spot” may be worn, copied inaccurately, mismatched, meeting a cylinder fault, or revealing a product-specific rekeying error.',
+    publishedDate: 'December 12, 2026',
+    datePublished: '2026-12-12',
+    readingTime: '12 min read',
+    category: 'Door Key and Cylinder Troubleshooting',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith comparing full and partial key insertion, key wear, duplicate quality, cylinder operation, and open-door lock testing',
+    seoTitle: 'Key Only Works Pulled Out Slightly? | Harnett County',
+    seoDescription: 'Why does a key work only when pulled out slightly? Learn how worn or inaccurate keys, cylinder faults, rekeying errors, and door pressure affect the symptom.',
+    about: ['Key only works when pulled out slightly', 'Key works partially inserted', 'Worn house key troubleshooting', 'Door lock cylinder problem', 'Harnett County locksmith'],
+  },
+  {
     slug: 'panic-bar-door-keypad-entry-nc',
     title: 'Can You Add Keypad Entry to a Panic-Bar Door?',
     excerpt: 'Often—but the outside keypad trim must match the exact exit device, door, preparation, power plan, and required functions while preserving immediate inside egress.',

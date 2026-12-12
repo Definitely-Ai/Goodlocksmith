@@ -123,6 +123,7 @@ import FrenchDoorSecurityGuidePost from './FrenchDoorSecurityGuidePost';
 import DeadboltPartwayExtensionGuidePost from './DeadboltPartwayExtensionGuidePost';
 import BusinessDoorLatchGuardGuidePost from './BusinessDoorLatchGuardGuidePost';
 import PanicBarKeypadEntryGuidePost from './PanicBarKeypadEntryGuidePost';
+import KeyWorksPulledOutGuidePost from './KeyWorksPulledOutGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -187,6 +188,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'key-only-works-pulled-out-slightly-nc') {
+    return <KeyWorksPulledOutGuidePost post={post} />;
+  }
 
   if (post.slug === 'panic-bar-door-keypad-entry-nc') {
     return <PanicBarKeypadEntryGuidePost post={post} />;
