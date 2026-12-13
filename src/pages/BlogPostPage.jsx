@@ -124,6 +124,7 @@ import DeadboltPartwayExtensionGuidePost from './DeadboltPartwayExtensionGuidePo
 import BusinessDoorLatchGuardGuidePost from './BusinessDoorLatchGuardGuidePost';
 import PanicBarKeypadEntryGuidePost from './PanicBarKeypadEntryGuidePost';
 import KeyWorksPulledOutGuidePost from './KeyWorksPulledOutGuidePost';
+import SpinningLockCylinderGuidePost from './SpinningLockCylinderGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -188,6 +189,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'lock-cylinder-spins-without-unlocking-door-nc') {
+    return <SpinningLockCylinderGuidePost post={post} />;
+  }
 
   if (post.slug === 'key-only-works-pulled-out-slightly-nc') {
     return <KeyWorksPulledOutGuidePost post={post} />;

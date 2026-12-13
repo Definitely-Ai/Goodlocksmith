@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'lock-cylinder-spins-without-unlocking-door-nc',
+    title: 'Why Does the Lock Cylinder Spin Without Unlocking the Door?',
+    excerpt: 'A free-spinning or physically loose cylinder may no longer be transferring motion through its tailpiece, driver, cam, spindle, latch, or bolt connection.',
+    publishedDate: 'December 13, 2026',
+    datePublished: '2026-12-13',
+    readingTime: '12 min read',
+    category: 'Spinning Lock Cylinder Troubleshooting',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying whether a key plug, lock cylinder body, tailpiece, driver, cam, thumbturn, latch, or bolt is spinning without operating the door',
+    seoTitle: 'Lock Cylinder Spins Without Unlocking? | Harnett County',
+    seoDescription: 'Why does a lock cylinder spin without unlocking? Learn how tailpieces, drivers, cams, loose cylinders, latches, and bolts affect this exact symptom.',
+    about: ['Lock cylinder spins without unlocking', 'Key cylinder spins freely', 'Loose door lock cylinder', 'Commercial lock cylinder repair', 'Harnett County locksmith'],
+  },
+  {
     slug: 'key-only-works-pulled-out-slightly-nc',
     title: 'Why Does My Key Only Work When I Pull It Out Slightly?',
     excerpt: 'A key that turns only at a partial-insertion “sweet spot” may be worn, copied inaccurately, mismatched, meeting a cylinder fault, or revealing a product-specific rekeying error.',
