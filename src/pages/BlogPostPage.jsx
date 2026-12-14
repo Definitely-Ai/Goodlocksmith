@@ -125,6 +125,7 @@ import BusinessDoorLatchGuardGuidePost from './BusinessDoorLatchGuardGuidePost';
 import PanicBarKeypadEntryGuidePost from './PanicBarKeypadEntryGuidePost';
 import KeyWorksPulledOutGuidePost from './KeyWorksPulledOutGuidePost';
 import SpinningLockCylinderGuidePost from './SpinningLockCylinderGuidePost';
+import TemporaryGuestSmartLockCodeGuidePost from './TemporaryGuestSmartLockCodeGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -189,6 +190,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'temporary-smart-lock-code-holiday-guests-nc') {
+    return <TemporaryGuestSmartLockCodeGuidePost post={post} />;
+  }
 
   if (post.slug === 'lock-cylinder-spins-without-unlocking-door-nc') {
     return <SpinningLockCylinderGuidePost post={post} />;

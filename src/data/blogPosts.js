@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'temporary-smart-lock-code-holiday-guests-nc',
+    title: 'Should You Give Holiday Guests a Temporary Smart-Lock Code?',
+    excerpt: 'A unique time-limited code can be more controlled than sharing the household code—but only when the exact lock supports the intended schedule and is tested first.',
+    publishedDate: 'December 14, 2026',
+    datePublished: '2026-12-14',
+    readingTime: '12 min read',
+    category: 'Temporary Smart-Lock Guest Access',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith reviewing a temporary smart-lock guest code, access schedule, battery condition, door alignment, backup entry, and safe inside release',
+    seoTitle: 'Temporary Smart-Lock Codes for Guests | Harnett County',
+    seoDescription: 'Should you give guests a temporary smart-lock code? Learn how scheduled, one-time, and recurring access differ—and what to test, share, and remove.',
+    about: ['Temporary smart lock code for guests', 'Holiday guest door code', 'Scheduled smart lock access', 'One-time smart lock code', 'Harnett County smart lock installation'],
+  },
+  {
     slug: 'lock-cylinder-spins-without-unlocking-door-nc',
     title: 'Why Does the Lock Cylinder Spin Without Unlocking the Door?',
     excerpt: 'A free-spinning or physically loose cylinder may no longer be transferring motion through its tailpiece, driver, cam, spindle, latch, or bolt connection.',
