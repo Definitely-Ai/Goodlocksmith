@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'business-holiday-lock-access-checklist-nc',
+    title: 'Closing Your Business for the Holidays? A Lock-and-Access Checklist',
+    excerpt: 'Before a holiday closure, test each opening, account for keys and credentials, adjust supported schedules, preserve safe egress, and document reopening access.',
+    publishedDate: 'December 15, 2026',
+    datePublished: '2026-12-15',
+    readingTime: '13 min read',
+    category: 'Business Holiday Lock Planning',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith reviewing a business holiday closing checklist with commercial doors, keys, credentials, automatic unlock schedules, panic hardware, and safe exit',
+    seoTitle: 'Business Holiday Lock Checklist | Harnett County, NC',
+    seoDescription: 'Closing for the holidays? Test business locks, account for keys and credentials, adjust supported access schedules, preserve egress, and plan reopening.',
+    about: ['Business holiday lock checklist', 'Holiday business security checklist', 'Commercial key control', 'Holiday access control schedule', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'temporary-smart-lock-code-holiday-guests-nc',
     title: 'Should You Give Holiday Guests a Temporary Smart-Lock Code?',
     excerpt: 'A unique time-limited code can be more controlled than sharing the household code—but only when the exact lock supports the intended schedule and is tested first.',

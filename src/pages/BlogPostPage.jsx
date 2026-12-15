@@ -126,6 +126,7 @@ import PanicBarKeypadEntryGuidePost from './PanicBarKeypadEntryGuidePost';
 import KeyWorksPulledOutGuidePost from './KeyWorksPulledOutGuidePost';
 import SpinningLockCylinderGuidePost from './SpinningLockCylinderGuidePost';
 import TemporaryGuestSmartLockCodeGuidePost from './TemporaryGuestSmartLockCodeGuidePost';
+import BusinessHolidayClosureLockChecklistPost from './BusinessHolidayClosureLockChecklistPost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -190,6 +191,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'business-holiday-lock-access-checklist-nc') {
+    return <BusinessHolidayClosureLockChecklistPost post={post} />;
+  }
 
   if (post.slug === 'temporary-smart-lock-code-holiday-guests-nc') {
     return <TemporaryGuestSmartLockCodeGuidePost post={post} />;
