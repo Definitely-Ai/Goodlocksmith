@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'church-holiday-event-key-access-plan-nc',
+    title: 'Holiday Services and Events: How Should a Church Manage Keys and Door Access?',
+    excerpt: 'Map each opening, limit and track keys, use supported individual credentials where appropriate, test doors early, and preserve safe inside release.',
+    publishedDate: 'December 16, 2026',
+    datePublished: '2026-12-16',
+    readingTime: '13 min read',
+    category: 'Church Key Control and Door Access',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith reviewing a church holiday event access plan with exterior entrances, volunteer keys, individual credentials, panic hardware, and required exits',
+    seoTitle: 'Church Key Control & Door Access | Harnett County, NC',
+    seoDescription: 'Planning holiday services? Learn how churches can map doors, track volunteer keys, manage credentials, test locks, and preserve safe emergency exit.',
+    about: ['Church key control', 'Church door access plan', 'Holiday worship service security', 'Volunteer key management', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'business-holiday-lock-access-checklist-nc',
     title: 'Closing Your Business for the Holidays? A Lock-and-Access Checklist',
     excerpt: 'Before a holiday closure, test each opening, account for keys and credentials, adjust supported schedules, preserve safe egress, and document reopening access.',
