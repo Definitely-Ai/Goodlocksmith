@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'lift-handle-to-lock-multipoint-door-nc',
+    title: 'Why Do I Have to Lift the Door Handle Before Turning the Key?',
+    excerpt: 'Lifting the handle is normal on many multipoint locks because it engages additional locking points. Learn when the motion is intended—and when binding needs service.',
+    publishedDate: 'December 17, 2026',
+    datePublished: '2026-12-17',
+    readingTime: '13 min read',
+    category: 'Multipoint Door Lock Operation',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a lift-to-lock multipoint entry door with a lever, keyed cylinder, long lock strip, hooks, rollers, and matching frame keepers',
+    seoTitle: 'Lift Handle to Lock Door? Multipoint Locks Explained',
+    seoDescription: 'Why must you lift the handle before turning the key? Learn how multipoint door locks operate, what binding means, safe checks, and when to call a locksmith.',
+    about: ['Lift handle to lock door', 'Multipoint door lock', 'Lift-to-lock door handle', 'French door multipoint lock', 'Harnett County locksmith'],
+  },
+  {
     slug: 'church-holiday-event-key-access-plan-nc',
     title: 'Holiday Services and Events: How Should a Church Manage Keys and Door Access?',
     excerpt: 'Map each opening, limit and track keys, use supported individual credentials where appropriate, test doors early, and preserve safe inside release.',

@@ -128,6 +128,7 @@ import SpinningLockCylinderGuidePost from './SpinningLockCylinderGuidePost';
 import TemporaryGuestSmartLockCodeGuidePost from './TemporaryGuestSmartLockCodeGuidePost';
 import BusinessHolidayClosureLockChecklistPost from './BusinessHolidayClosureLockChecklistPost';
 import ChurchHolidayEventAccessGuidePost from './ChurchHolidayEventAccessGuidePost';
+import LiftHandleMultipointLockGuidePost from './LiftHandleMultipointLockGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -192,6 +193,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'lift-handle-to-lock-multipoint-door-nc') {
+    return <LiftHandleMultipointLockGuidePost post={post} />;
+  }
 
   if (post.slug === 'church-holiday-event-key-access-plan-nc') {
     return <ChurchHolidayEventAccessGuidePost post={post} />;
