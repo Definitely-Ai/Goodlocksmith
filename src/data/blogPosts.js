@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'fire-rated-door-lock-replacement-nc',
+    title: 'Can You Replace a Lock on a Fire-Rated Door With Any Lock?',
+    excerpt: 'A fire-rated opening is a tested assembly. Learn why replacement hardware must preserve its listing, preparation, positive latching, closing, and required egress.',
+    publishedDate: 'December 18, 2026',
+    datePublished: '2026-12-18',
+    readingTime: '13 min read',
+    category: 'Fire-Rated Door Lock Service',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a labeled fire-rated door, frame, lock, latch, strike, closer, panic hardware, and safe inside release before compatible service',
+    seoTitle: 'Fire-Rated Door Lock Replacement | Harnett County, NC',
+    seoDescription: 'Can any lock replace hardware on a fire-rated door? Learn what labels, listings, preparation, positive latching, closing, and safe egress require.',
+    about: ['Fire-rated door lock replacement', 'Fire door lock hardware', 'Listed fire exit hardware', 'Commercial door positive latching', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'lift-handle-to-lock-multipoint-door-nc',
     title: 'Why Do I Have to Lift the Door Handle Before Turning the Key?',
     excerpt: 'Lifting the handle is normal on many multipoint locks because it engages additional locking points. Learn when the motion is intended—and when binding needs service.',

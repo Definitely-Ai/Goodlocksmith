@@ -129,6 +129,7 @@ import TemporaryGuestSmartLockCodeGuidePost from './TemporaryGuestSmartLockCodeG
 import BusinessHolidayClosureLockChecklistPost from './BusinessHolidayClosureLockChecklistPost';
 import ChurchHolidayEventAccessGuidePost from './ChurchHolidayEventAccessGuidePost';
 import LiftHandleMultipointLockGuidePost from './LiftHandleMultipointLockGuidePost';
+import FireRatedDoorLockReplacementGuidePost from './FireRatedDoorLockReplacementGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -193,6 +194,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'fire-rated-door-lock-replacement-nc') {
+    return <FireRatedDoorLockReplacementGuidePost post={post} />;
+  }
 
   if (post.slug === 'lift-handle-to-lock-multipoint-door-nc') {
     return <LiftHandleMultipointLockGuidePost post={post} />;
