@@ -130,6 +130,7 @@ import BusinessHolidayClosureLockChecklistPost from './BusinessHolidayClosureLoc
 import ChurchHolidayEventAccessGuidePost from './ChurchHolidayEventAccessGuidePost';
 import LiftHandleMultipointLockGuidePost from './LiftHandleMultipointLockGuidePost';
 import FireRatedDoorLockReplacementGuidePost from './FireRatedDoorLockReplacementGuidePost';
+import KeyRetainingLockGuidePost from './KeyRetainingLockGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -194,6 +195,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'key-retaining-lock-key-wont-come-out-nc') {
+    return <KeyRetainingLockGuidePost post={post} />;
+  }
 
   if (post.slug === 'fire-rated-door-lock-replacement-nc') {
     return <FireRatedDoorLockReplacementGuidePost post={post} />;

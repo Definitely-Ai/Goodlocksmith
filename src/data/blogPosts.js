@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'key-retaining-lock-key-wont-come-out-nc',
+    title: 'Why Won’t the Key Come Out Until the Lock Is Locked?',
+    excerpt: 'Some padlocks, cabinet locks, and other supported locks intentionally retain the key while open. Learn how to recognize normal key retention without forcing a genuine fault.',
+    publishedDate: 'December 19, 2026',
+    datePublished: '2026-12-19',
+    readingTime: '13 min read',
+    category: 'Key-Retaining Lock Operation',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying whether a key-retaining padlock, cabinet lock, cam lock, or cylinder is operating normally or holding a key because of a fault',
+    seoTitle: 'Key-Retaining Locks Explained | Harnett County, NC',
+    seoDescription: 'Why will a key come out only after the lock is secured? Learn how key-retaining locks work, how they differ from a stuck key, and when to stop forcing it.',
+    about: ['Key retaining lock', 'Key will not come out until lock is locked', 'Key retaining padlock', 'Captive key lock', 'Harnett County locksmith'],
+  },
+  {
     slug: 'fire-rated-door-lock-replacement-nc',
     title: 'Can You Replace a Lock on a Fire-Rated Door With Any Lock?',
     excerpt: 'A fire-rated opening is a tested assembly. Learn why replacement hardware must preserve its listing, preparation, positive latching, closing, and required egress.',
