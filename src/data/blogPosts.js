@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'rekey-multipoint-door-lock-cylinder-nc',
+    title: 'Can You Rekey a Multipoint Door Lock Without Replacing the Whole Mechanism?',
+    excerpt: 'Often, the keyed cylinder can be serviced separately from the long multipoint lock. The exact cylinder, keyway, dimensions, drive part, and door system decide the answer.',
+    publishedDate: 'December 20, 2026',
+    datePublished: '2026-12-20',
+    readingTime: '14 min read',
+    category: 'Multipoint Door Lock Rekeying',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying the cylinder, keyway, thumbturn, tailpiece, lockcase, hooks, rollers, shootbolts, and long rail on a multipoint patio door before rekeying',
+    seoTitle: 'Rekey a Multipoint Door Lock | Harnett County, NC',
+    seoDescription: 'Can a multipoint door lock be rekeyed without replacing it? Learn how cylinders, keyways, dimensions, drive parts, and door operation affect the answer.',
+    about: ['Rekey multipoint door lock', 'Multipoint door lock cylinder', 'Patio door lock rekeying', 'Multipoint lock cylinder replacement', 'Harnett County locksmith'],
+  },
+  {
     slug: 'key-retaining-lock-key-wont-come-out-nc',
     title: 'Why Won’t the Key Come Out Until the Lock Is Locked?',
     excerpt: 'Some padlocks, cabinet locks, and other supported locks intentionally retain the key while open. Learn how to recognize normal key retention without forcing a genuine fault.',

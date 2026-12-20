@@ -131,6 +131,7 @@ import ChurchHolidayEventAccessGuidePost from './ChurchHolidayEventAccessGuidePo
 import LiftHandleMultipointLockGuidePost from './LiftHandleMultipointLockGuidePost';
 import FireRatedDoorLockReplacementGuidePost from './FireRatedDoorLockReplacementGuidePost';
 import KeyRetainingLockGuidePost from './KeyRetainingLockGuidePost';
+import MultipointDoorLockRekeyGuidePost from './MultipointDoorLockRekeyGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -195,6 +196,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'rekey-multipoint-door-lock-cylinder-nc') {
+    return <MultipointDoorLockRekeyGuidePost post={post} />;
+  }
 
   if (post.slug === 'key-retaining-lock-key-wont-come-out-nc') {
     return <KeyRetainingLockGuidePost post={post} />;
