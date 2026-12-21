@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'aluminum-storefront-door-lock-deadbolt-fit-nc',
+    title: 'Why Won’t a Standard Deadbolt Fit an Aluminum Storefront Door?',
+    excerpt: 'Narrow aluminum stiles commonly use purpose-built commercial locks, cylinders, strikes, and mounting preparations—not an ordinary residential bored deadbolt.',
+    publishedDate: 'December 21, 2026',
+    datePublished: '2026-12-21',
+    readingTime: '14 min read',
+    category: 'Aluminum Storefront Door Locks',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying an aluminum storefront door stile, lock preparation, deadlock, deadlatch, mortise cylinder, cam, strike, closer, and inside release',
+    seoTitle: 'Aluminum Storefront Door Locks | Harnett County, NC',
+    seoDescription: 'Why won’t a standard deadbolt fit an aluminum storefront door? Learn how narrow stiles, commercial lock preparations, cylinders, strikes, and egress differ.',
+    about: ['Aluminum storefront door lock', 'Narrow stile door lock', 'Storefront deadlock', 'Commercial aluminum door deadlatch', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'rekey-multipoint-door-lock-cylinder-nc',
     title: 'Can You Rekey a Multipoint Door Lock Without Replacing the Whole Mechanism?',
     excerpt: 'Often, the keyed cylinder can be serviced separately from the long multipoint lock. The exact cylinder, keyway, dimensions, drive part, and door system decide the answer.',

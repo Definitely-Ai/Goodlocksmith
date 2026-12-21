@@ -132,6 +132,7 @@ import LiftHandleMultipointLockGuidePost from './LiftHandleMultipointLockGuidePo
 import FireRatedDoorLockReplacementGuidePost from './FireRatedDoorLockReplacementGuidePost';
 import KeyRetainingLockGuidePost from './KeyRetainingLockGuidePost';
 import MultipointDoorLockRekeyGuidePost from './MultipointDoorLockRekeyGuidePost';
+import AluminumStorefrontDoorLockGuidePost from './AluminumStorefrontDoorLockGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -196,6 +197,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'aluminum-storefront-door-lock-deadbolt-fit-nc') {
+    return <AluminumStorefrontDoorLockGuidePost post={post} />;
+  }
 
   if (post.slug === 'rekey-multipoint-door-lock-cylinder-nc') {
     return <MultipointDoorLockRekeyGuidePost post={post} />;
