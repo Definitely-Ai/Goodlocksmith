@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'electric-strike-buzzes-door-wont-open-nc',
+    title: 'Electric Strike Buzzes but the Door Won’t Open: What Does That Mean?',
+    excerpt: 'A buzz or click does not prove the keeper released. Learn how latch preload, alignment, seals, closer action, voltage, and hardware compatibility affect the opening.',
+    publishedDate: 'December 22, 2026',
+    datePublished: '2026-12-22',
+    readingTime: '14 min read',
+    category: 'Electric Strike Troubleshooting',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying an electric strike, keeper, latch preload, door alignment, closer, seals, power supply, and access-control release at a business door',
+    seoTitle: 'Electric Strike Buzzes but Won’t Open | Harnett County',
+    seoDescription: 'Electric strike buzzes but the door will not open? Learn how preload, alignment, voltage, latch compatibility, and egress affect troubleshooting.',
+    about: ['Electric strike buzzes but door will not open', 'Electric strike preload', 'Electric strike door alignment', 'Commercial access-control door', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'aluminum-storefront-door-lock-deadbolt-fit-nc',
     title: 'Why Won’t a Standard Deadbolt Fit an Aluminum Storefront Door?',
     excerpt: 'Narrow aluminum stiles commonly use purpose-built commercial locks, cylinders, strikes, and mounting preparations—not an ordinary residential bored deadbolt.',
