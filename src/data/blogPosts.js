@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'panic-bar-outside-lever-stays-locked-nc',
+    title: 'Why Does the Outside Lever Stay Locked When the Panic Bar Still Opens?',
+    excerpt: 'Free exit and controlled entry are separate functions. Learn how exit-only, night-latch, key-locking lever, and electrified panic-bar trim behave.',
+    publishedDate: 'December 23, 2026',
+    datePublished: '2026-12-23',
+    readingTime: '14 min read',
+    category: 'Panic Bar Outside Trim',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'A Good Locksmith identifying a panic bar, outside lever trim, key cylinder, night-latch function, strike, latch, and access-control hardware at a business door',
+    seoTitle: 'Panic Bar Outside Lever Stays Locked | Harnett County',
+    seoDescription: 'Why does a panic-bar outside lever stay locked? Learn how exit-only, night-latch, key-locking lever, and electrified trim control business-door entry.',
+    about: ['Panic bar outside lever stays locked', 'Exit device outside trim', 'Panic bar night-latch function', 'Commercial door lever trim', 'Harnett County commercial locksmith'],
+  },
+  {
     slug: 'electric-strike-buzzes-door-wont-open-nc',
     title: 'Electric Strike Buzzes but the Door Won’t Open: What Does That Mean?',
     excerpt: 'A buzz or click does not prove the keeper released. Learn how latch preload, alignment, seals, closer action, voltage, and hardware compatibility affect the opening.',

@@ -134,6 +134,7 @@ import KeyRetainingLockGuidePost from './KeyRetainingLockGuidePost';
 import MultipointDoorLockRekeyGuidePost from './MultipointDoorLockRekeyGuidePost';
 import AluminumStorefrontDoorLockGuidePost from './AluminumStorefrontDoorLockGuidePost';
 import ElectricStrikeBuzzingGuidePost from './ElectricStrikeBuzzingGuidePost';
+import PanicBarOutsideLeverGuidePost from './PanicBarOutsideLeverGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -198,6 +199,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'panic-bar-outside-lever-stays-locked-nc') {
+    return <PanicBarOutsideLeverGuidePost post={post} />;
+  }
 
   if (post.slug === 'electric-strike-buzzes-door-wont-open-nc') {
     return <ElectricStrikeBuzzingGuidePost post={post} />;
