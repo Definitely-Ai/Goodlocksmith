@@ -135,6 +135,7 @@ import MultipointDoorLockRekeyGuidePost from './MultipointDoorLockRekeyGuidePost
 import AluminumStorefrontDoorLockGuidePost from './AluminumStorefrontDoorLockGuidePost';
 import ElectricStrikeBuzzingGuidePost from './ElectricStrikeBuzzingGuidePost';
 import PanicBarOutsideLeverGuidePost from './PanicBarOutsideLeverGuidePost';
+import DigitalCarKeyBackupGuidePost from './DigitalCarKeyBackupGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -199,6 +200,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'digital-car-key-phone-lost-dead-nc') {
+    return <DigitalCarKeyBackupGuidePost post={post} />;
+  }
 
   if (post.slug === 'panic-bar-outside-lever-stays-locked-nc') {
     return <PanicBarOutsideLeverGuidePost post={post} />;

@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'digital-car-key-phone-lost-dead-nc',
+    title: 'What Happens to Your Digital Car Key If Your Phone Dies or Goes Missing?',
+    excerpt: 'Know when your phone key can work on low power, what to do if the phone goes missing, and how to test a spare fob before you need it.',
+    publishedDate: 'December 24, 2026',
+    datePublished: '2026-12-24',
+    readingTime: '4 min read',
+    category: 'Digital Car Keys',
+    image: '/images/local-car-lockout-good-locksmith.webp',
+    imageAlt: 'Vehicle lockout service from A Good Locksmith',
+    seoTitle: 'Digital Car Key: What If Your Phone Dies or Is Lost?',
+    seoDescription: 'Use your phone as a car key? Learn when low-power access may work, how to secure a lost phone key, and why to test a spare fob before you travel.',
+    about: ['Digital car key', 'Lost phone car key', 'Spare car key fob'],
+  },
+  {
     slug: 'panic-bar-outside-lever-stays-locked-nc',
     title: 'Why Does the Outside Lever Stay Locked When the Panic Bar Still Opens?',
     excerpt: 'Free exit and controlled entry are separate functions. Learn how exit-only, night-latch, key-locking lever, and electrified panic-bar trim behave.',
