@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'smart-lock-says-locked-door-open-nc',
+    title: 'Why Does My Smart Lock Say “Locked” When the Door Is Open?',
+    excerpt: 'A smart lock can report an extended bolt without knowing the door is ajar. Learn how to check door status, auto-lock settings, and strike alignment.',
+    publishedDate: 'December 25, 2026',
+    datePublished: '2026-12-25',
+    readingTime: '4 min read',
+    category: 'Smart Lock Troubleshooting',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'Residential lock service from A Good Locksmith',
+    seoTitle: 'Smart Lock Says Locked but the Door Is Open?',
+    seoDescription: 'Learn why your smart lock can show locked when the door is open, how door sensors differ from auto-lock timers, and what to check at the strike.',
+    about: ['Smart lock says locked but door is open', 'Smart lock door status', 'Door-position sensor', 'Smart lock auto-lock'],
+  },
+  {
     slug: 'digital-car-key-phone-lost-dead-nc',
     title: 'What Happens to Your Digital Car Key If Your Phone Dies or Goes Missing?',
     excerpt: 'Know when your phone key can work on low power, what to do if the phone goes missing, and how to test a spare fob before you need it.',

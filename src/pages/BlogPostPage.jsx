@@ -136,6 +136,7 @@ import AluminumStorefrontDoorLockGuidePost from './AluminumStorefrontDoorLockGui
 import ElectricStrikeBuzzingGuidePost from './ElectricStrikeBuzzingGuidePost';
 import PanicBarOutsideLeverGuidePost from './PanicBarOutsideLeverGuidePost';
 import DigitalCarKeyBackupGuidePost from './DigitalCarKeyBackupGuidePost';
+import SmartLockDoorStatusGuidePost from './SmartLockDoorStatusGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -200,6 +201,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'smart-lock-says-locked-door-open-nc') {
+    return <SmartLockDoorStatusGuidePost post={post} />;
+  }
 
   if (post.slug === 'digital-car-key-phone-lost-dead-nc') {
     return <DigitalCarKeyBackupGuidePost post={post} />;
