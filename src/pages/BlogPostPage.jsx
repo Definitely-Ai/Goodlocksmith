@@ -137,6 +137,7 @@ import ElectricStrikeBuzzingGuidePost from './ElectricStrikeBuzzingGuidePost';
 import PanicBarOutsideLeverGuidePost from './PanicBarOutsideLeverGuidePost';
 import DigitalCarKeyBackupGuidePost from './DigitalCarKeyBackupGuidePost';
 import SmartLockDoorStatusGuidePost from './SmartLockDoorStatusGuidePost';
+import RemovableDoorMullionGuidePost from './RemovableDoorMullionGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -201,6 +202,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'removable-door-mullion-commercial-double-doors-nc') {
+    return <RemovableDoorMullionGuidePost post={post} />;
+  }
 
   if (post.slug === 'smart-lock-says-locked-door-open-nc') {
     return <SmartLockDoorStatusGuidePost post={post} />;

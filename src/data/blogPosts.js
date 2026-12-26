@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'removable-door-mullion-commercial-double-doors-nc',
+    title: 'Can You Remove the Center Post Between Commercial Double Doors?',
+    excerpt: 'Find out what a removable door mullion does, why both doors may latch into it, and what to verify before and after a wide delivery.',
+    publishedDate: 'December 26, 2026',
+    datePublished: '2026-12-26',
+    readingTime: '4 min read',
+    category: 'Commercial Door Hardware',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'Commercial lock service from A Good Locksmith',
+    seoTitle: 'Removable Door Mullions on Commercial Double Doors',
+    seoDescription: 'Can the center post between commercial double doors come out? Learn what a removable mullion does and what to check before and after a delivery.',
+    about: ['Removable door mullion', 'Commercial double doors', 'Rim exit devices'],
+  },
+  {
     slug: 'smart-lock-says-locked-door-open-nc',
     title: 'Why Does My Smart Lock Say “Locked” When the Door Is Open?',
     excerpt: 'A smart lock can report an extended bolt without knowing the door is ajar. Learn how to check door status, auto-lock settings, and strike alignment.',
