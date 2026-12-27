@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'key-fob-not-working-in-one-location-nc',
+    title: 'Why Does My Key Fob Stop Working in One Location?',
+    excerpt: 'If a fob works at home but not in one parking spot, compare the spare, the remote buttons, and the location before replacing anything.',
+    publishedDate: 'December 27, 2026',
+    datePublished: '2026-12-27',
+    readingTime: '4 min read',
+    category: 'Car Key Fob Troubleshooting',
+    image: '/images/local-car-lockout-good-locksmith.webp',
+    imageAlt: 'Vehicle lockout service from A Good Locksmith',
+    seoTitle: 'Key Fob Not Working in One Location? What to Check',
+    seoDescription: 'Does your car key fob fail in one parking spot? Learn how to compare a spare, check passive entry, and tell when a replacement may help.',
+    about: ['Key fob not working in one location', 'Car remote range', 'Keyless entry troubleshooting'],
+  },
+  {
     slug: 'removable-door-mullion-commercial-double-doors-nc',
     title: 'Can You Remove the Center Post Between Commercial Double Doors?',
     excerpt: 'Find out what a removable door mullion does, why both doors may latch into it, and what to verify before and after a wide delivery.',
