@@ -139,6 +139,7 @@ import DigitalCarKeyBackupGuidePost from './DigitalCarKeyBackupGuidePost';
 import SmartLockDoorStatusGuidePost from './SmartLockDoorStatusGuidePost';
 import RemovableDoorMullionGuidePost from './RemovableDoorMullionGuidePost';
 import KeyFobLocationGuidePost from './KeyFobLocationGuidePost';
+import AlarmedExitDoorGuidePost from './AlarmedExitDoorGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -203,6 +204,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'alarmed-exit-door-vs-delayed-egress-nc') {
+    return <AlarmedExitDoorGuidePost post={post} />;
+  }
 
   if (post.slug === 'key-fob-not-working-in-one-location-nc') {
     return <KeyFobLocationGuidePost post={post} />;

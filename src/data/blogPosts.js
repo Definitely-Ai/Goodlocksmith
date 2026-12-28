@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'alarmed-exit-door-vs-delayed-egress-nc',
+    title: 'Does an Alarmed Exit Door Still Open Right Away?',
+    excerpt: 'Learn the difference between an exit alarm that alerts staff and delayed egress, and what to check when a commercial exit door sounds unexpectedly.',
+    publishedDate: 'December 28, 2026',
+    datePublished: '2026-12-28',
+    readingTime: '4 min read',
+    category: 'Commercial Exit Hardware',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'Commercial lock service from A Good Locksmith',
+    seoTitle: 'Alarmed Exit Doors vs. Delayed Egress: What to Know',
+    seoDescription: 'Does an alarmed exit door open right away? Learn how alarm-only panic bars differ from delayed egress and what to check if an exit door keeps alarming.',
+    about: ['Alarmed exit door', 'Alarmed panic bar', 'Delayed egress', 'Commercial exit hardware'],
+  },
+  {
     slug: 'key-fob-not-working-in-one-location-nc',
     title: 'Why Does My Key Fob Stop Working in One Location?',
     excerpt: 'If a fob works at home but not in one parking spot, compare the spare, the remote buttons, and the location before replacing anything.',
