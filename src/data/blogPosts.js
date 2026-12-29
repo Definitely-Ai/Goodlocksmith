@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'front-door-handleset-replacement-existing-holes-nc',
+    title: 'Will a New Front Door Handleset Fit the Existing Holes?',
+    excerpt: 'Measure the lower mounting screw, latch and deadbolt holes before choosing a replacement front door handleset.',
+    publishedDate: 'December 29, 2026',
+    datePublished: '2026-12-29',
+    readingTime: '4 min read',
+    category: 'Residential Door Hardware',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'Residential lock service from A Good Locksmith',
+    seoTitle: 'Front Door Handleset Replacement: Will It Fit?',
+    seoDescription: 'Replacing a front door handleset? Learn how to measure the bottom screw hole, check an adjustable through-bolt, and see if you can keep your deadbolt.',
+    about: ['Front door handleset replacement', 'Handleset bottom mounting hole', 'Adjustable through-bolt'],
+  },
+  {
     slug: 'alarmed-exit-door-vs-delayed-egress-nc',
     title: 'Does an Alarmed Exit Door Still Open Right Away?',
     excerpt: 'Learn the difference between an exit alarm that alerts staff and delayed egress, and what to check when a commercial exit door sounds unexpectedly.',
