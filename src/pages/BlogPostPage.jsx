@@ -141,6 +141,7 @@ import RemovableDoorMullionGuidePost from './RemovableDoorMullionGuidePost';
 import KeyFobLocationGuidePost from './KeyFobLocationGuidePost';
 import AlarmedExitDoorGuidePost from './AlarmedExitDoorGuidePost';
 import FrontDoorHandlesetFitGuidePost from './FrontDoorHandlesetFitGuidePost';
+import FobRemoteStartGuidePost from './FobRemoteStartGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -205,6 +206,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'key-fob-locks-doors-remote-start-not-working-nc') {
+    return <FobRemoteStartGuidePost post={post} />;
+  }
 
   if (post.slug === 'front-door-handleset-replacement-existing-holes-nc') {
     return <FrontDoorHandlesetFitGuidePost post={post} />;

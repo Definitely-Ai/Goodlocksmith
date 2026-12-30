@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'key-fob-locks-doors-remote-start-not-working-nc',
+    title: 'Why Does My Key Fob Lock the Doors but Not Remote Start?',
+    excerpt: 'Compare your original and spare fobs, then check the vehicle settings and conditions that can prevent remote start.',
+    publishedDate: 'December 30, 2026',
+    datePublished: '2026-12-30',
+    readingTime: '4 min read',
+    category: 'Car Key Fob Troubleshooting',
+    image: '/images/local-car-lockout-good-locksmith.webp',
+    imageAlt: 'Vehicle lockout service from A Good Locksmith',
+    seoTitle: 'Remote Start Not Working but the Key Fob Locks Doors?',
+    seoDescription: 'Does the fob lock your car but fail to remote start? Check your vehicle’s requirements and compare a spare before paying for a replacement.',
+    about: ['Remote start not working', 'Car key fob compatibility', 'Spare car key fob'],
+  },
+  {
     slug: 'front-door-handleset-replacement-existing-holes-nc',
     title: 'Will a New Front Door Handleset Fit the Existing Holes?',
     excerpt: 'Measure the lower mounting screw, latch and deadbolt holes before choosing a replacement front door handleset.',
