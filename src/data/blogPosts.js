@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'hold-open-door-closer-vs-delayed-action-nc',
+    title: 'Do You Need a Hold-Open Door Closer or Delayed Action?',
+    excerpt: 'Choose between a door that stays open and one that gives people time to pass before closing. Check fire-door and security requirements first.',
+    publishedDate: 'December 31, 2026',
+    datePublished: '2026-12-31',
+    readingTime: '4 min read',
+    category: 'Commercial Door Hardware',
+    image: '/images/commercial-rekey-good-locksmith.webp',
+    imageAlt: 'Commercial lock service from A Good Locksmith',
+    seoTitle: 'Hold-Open Door Closer vs. Delayed Action',
+    seoDescription: 'Compare hold-open and delayed-action door closers for deliveries and daily use. Learn why fire doors need special care before changing hardware.',
+    about: ['Hold-open door closer', 'Delayed-action door closer', 'Fire-door hold-open hardware'],
+  },
+  {
     slug: 'key-fob-locks-doors-remote-start-not-working-nc',
     title: 'Why Does My Key Fob Lock the Doors but Not Remote Start?',
     excerpt: 'Compare your original and spare fobs, then check the vehicle settings and conditions that can prevent remote start.',
