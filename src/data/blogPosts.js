@@ -1,5 +1,19 @@
 export const blogPosts = [
   {
+    slug: 'matter-smart-lock-need-thread-hub-nc',
+    title: 'Do You Need a Hub for a Matter Smart Lock?',
+    excerpt: 'Find out when a Matter smart lock needs a Thread border router and what to check for guest codes, remote access, and door fit.',
+    publishedDate: 'January 1, 2027',
+    datePublished: '2027-01-01',
+    readingTime: '4 min read',
+    category: 'Smart Lock Buying Guides',
+    image: '/images/residential-rekey-good-locksmith.webp',
+    imageAlt: 'Residential lock service from A Good Locksmith',
+    seoTitle: 'Matter Smart Lock: Do You Need a Hub or Thread?',
+    seoDescription: 'Buying a Matter smart lock? Learn when you need a Thread border router, what your app can control, and how to check door fit before you buy.',
+    about: ['Matter smart lock', 'Thread border router', 'Smart lock compatibility'],
+  },
+  {
     slug: 'hold-open-door-closer-vs-delayed-action-nc',
     title: 'Do You Need a Hold-Open Door Closer or Delayed Action?',
     excerpt: 'Choose between a door that stays open and one that gives people time to pass before closing. Check fire-door and security requirements first.',

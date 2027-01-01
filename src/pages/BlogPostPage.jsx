@@ -143,6 +143,7 @@ import AlarmedExitDoorGuidePost from './AlarmedExitDoorGuidePost';
 import FrontDoorHandlesetFitGuidePost from './FrontDoorHandlesetFitGuidePost';
 import FobRemoteStartGuidePost from './FobRemoteStartGuidePost';
 import DoorCloserHoldOpenGuidePost from './DoorCloserHoldOpenGuidePost';
+import MatterSmartLockGuidePost from './MatterSmartLockGuidePost';
 import { getBlogPost } from '../data/blogPosts';
 import { phoneLink } from '../data/cities';
 import './Blog.css';
@@ -207,6 +208,10 @@ const BlogPostPage = () => {
   }, [post]);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  if (post.slug === 'matter-smart-lock-need-thread-hub-nc') {
+    return <MatterSmartLockGuidePost post={post} />;
+  }
 
   if (post.slug === 'hold-open-door-closer-vs-delayed-action-nc') {
     return <DoorCloserHoldOpenGuidePost post={post} />;
